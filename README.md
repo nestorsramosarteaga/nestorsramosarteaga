@@ -27,6 +27,7 @@ También trabajo con agentes de IA como Claude Code y OpenCode, a partir de espe
 ## Proyectos destacados
 
 - [**webhook-inspector**](https://github.com/nestorsramosarteaga/webhook-inspector): herramienta para recibir e inspeccionar webhooks, con API en Laravel 13, panel en React y TypeScript, MySQL, Docker, pruebas y CI.
+- [**mysql-readonly-mcp**](https://github.com/nestorsramosarteaga/mysql-readonly-mcp): servidor MCP en Python para que asistentes de IA consulten MySQL en solo lectura, con validación de consultas, usuario de permisos mínimos y pruebas.
 - [**laravel11-api-rest-auth-sanctum**](https://github.com/nestorsramosarteaga/laravel11-api-rest-auth-sanctum): API REST de productos y marcas en Laravel 11, con autenticación Sanctum, policies y patrón repositorio.
 - [**node-ts-NOCapp**](https://github.com/nestorsramosarteaga/node-ts-NOCapp): monitor de servicios en Node.js y TypeScript con arquitectura limpia, PostgreSQL, MongoDB y pruebas con Jest.
 - [**laravel-soccer-leagues**](https://github.com/nestorsramosarteaga/laravel-soccer-leagues): back-end en Laravel para ligas de fútbol, en desarrollo. Incluye autenticación, API de federaciones y modelo de datos de equipos, temporadas y torneos.
